@@ -1,0 +1,5 @@
+loguru
+jinja2
+requests
+openai
+python-dotenv

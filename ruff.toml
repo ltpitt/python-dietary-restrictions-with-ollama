@@ -1,0 +1,10 @@
+
+# Ruff configuration for dietary-restrictions-with-ollama
+
+[lint]
+select = ["E", "F", "I", "B"]
+ignore = []
+
+[lint.per-file-ignores]
+"analyzer.py" = ["E501"]
+"recipes.py" = ["E501"]
