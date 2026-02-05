@@ -1,5 +1,5 @@
 
-# python-dietary-restrictions-with-ollama
+# python-dietary-restrictions-with-llm
 
 This project analyzes recipes for dietary restrictions using either a local LLM (Ollama) or OpenAI-compatible APIs (e.g., Vocareum). It is modular, secure, and production-ready.
 
